@@ -11,7 +11,6 @@ package com.mycompany.projectenetbeansgitbua;
 public class ProjecteNetBeansGitBUA {
 
     public static void main(String[] args) {
-        System.out.println("Esta es la segunda version para el proyecto"
-                + "de NetBeans...");
+        System.out.println("Modificacion desde la rama nueva");
     }
 }
