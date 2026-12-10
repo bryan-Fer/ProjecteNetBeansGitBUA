@@ -11,6 +11,6 @@ package com.mycompany.projectenetbeansgitbua;
 public class ProjecteNetBeansGitBUA {
 
     public static void main(String[] args) {
-        System.out.println("Modificacion desde la rama nueva");
+        System.out.println("Version desde master");
     }
 }
